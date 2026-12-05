@@ -1,4 +1,4 @@
----
+
 
 <h2 align=center>👩‍💻 ABOUT ME</h2>
 <div align=center>
@@ -11,7 +11,7 @@
 
 </div>
 
----
+
 
 <h2 align=center>🛠️ TECH STACK</h2>
 <h3 align=center>🤖 MACHINE LEARNING & DEEP LEARNING</h3>
@@ -46,7 +46,7 @@
 <img src="https://img.shields.io/badge/Anaconda-BAE6FD?style=for-the-badge&logo=anaconda&logoColor=1E3A8A">
 </p>
 
----
+
 
 <h2 align=center>📬 CONNECT WITH ME</h2>
 <div align=center>
