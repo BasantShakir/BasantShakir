@@ -1,16 +1,28 @@
-<div align=center><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=54&duration=2500&pause=800&color=FFFFFF&background=0B1220&center=true&vCenter=true&width=900&height=260&lines=BASANT+SHAKIR;Master%27s+Student+in+AI+%7C+Deep+Learning" width="100%"></div>
+<div align="center">
 
-<h2 align=center>👩‍💻 ABOUT ME</h2>
-<div align=center>
-
-**💼 Master's Student in Artificial Intelligence | Specializing in Deep Learning**<br>
-**🎓 Bachelor's degree in Computer Science**<br>
-**🌱 Research Spotlight: Vision Transformer (ViT) for Medical Imaging**<br>
-**🔬 Passionate about building intelligent systems & extracting insights from complex data**<br>
-**💬 Ask me about: Neural Networks, TensorFlow/PyTorch, Data Analysis, or AI Research**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=blur&height=260&width=900&color=0:60A5FA%2C50:93C5FD%2C100:E0F2FE&text=BASANT%20SHAKIR&fontSize=54&fontColor=ffffff&fontAlignY=45&desc=Master%27s%20Student%20in%20AI%20%7C%20Deep%20Learning&descAlignY=70&descSize=16">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=blur&height=260&width=900&color=0:60A5FA%2C50:93C5FD%2C100:E0F2FE&text=BASANT%20SHAKIR&fontSize=54&fontColor=1E3A8A&fontAlignY=45&desc=Master%27s%20Student%20in%20AI%20%7C%20Deep%20Learning&descAlignY=70&descSize=16">
+  <img alt="Basant Shakir" src="https://capsule-render.vercel.app/api?type=blur&height=260&width=900&color=0:60A5FA%2C50:93C5FD%2C100:E0F2FE&text=BASANT%20SHAKIR&fontSize=54&fontColor=ffffff&fontAlignY=45&desc=Master%27s%20Student%20in%20AI%20%7C%20Deep%20Learning&descAlignY=70&descSize=16">
+</picture>
 
 </div>
 
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3B82F6%2C100:BAE6FD&height=4&width=1000" width="100%" alt="divider" />
+
+<h2 align="center">👩‍💻 ABOUT ME</h2>
+
+<div align="center">
+
+**💼 Master's Student in Artificial Intelligence | Specializing in Deep Learning**<br/>
+**🎓 Bachelor's degree in Computer Science**<br/>
+**🌱 Research Spotlight: Vision Transformer (ViT) for Medical Imaging**<br/>
+**🔬 Passionate about building intelligent systems & extracting insights from complex data**<br/>
+**💬 Ask me about: Neural Networks, TensorFlow/PyTorch, Data Analysis, or AI Research**
+
+</div>
 
 
 <h2 align=center>🛠️ TECH STACK</h2>
