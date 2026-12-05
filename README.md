@@ -1,29 +1,19 @@
-<div align="center">
+<div align=center><img src="basant-header.gif" width="100%"></div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=blur&height=260&width=900&color=0:60A5FA%2C50:93C5FD%2C100:E0F2FE&text=BASANT%20SHAKIR&fontSize=54&fontColor=ffffff&fontAlignY=45&desc=Master%27s%20Student%20in%20AI%20%7C%20Deep%20Learning&descAlignY=70&descSize=16">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=blur&height=260&width=900&color=0:60A5FA%2C50:93C5FD%2C100:E0F2FE&text=BASANT%20SHAKIR&fontSize=54&fontColor=1E3A8A&fontAlignY=45&desc=Master%27s%20Student%20in%20AI%20%7C%20Deep%20Learning&descAlignY=70&descSize=16">
-  <img alt="Basant Shakir" src="https://capsule-render.vercel.app/api?type=blur&height=260&width=900&color=0:60A5FA%2C50:93C5FD%2C100:E0F2FE&text=BASANT%20SHAKIR&fontSize=54&fontColor=ffffff&fontAlignY=45&desc=Master%27s%20Student%20in%20AI%20%7C%20Deep%20Learning&descAlignY=70&descSize=16">
-</picture>
+---
 
-</div>
+<h2 align=center>👩‍💻 ABOUT ME</h2>
+<div align=center>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3B82F6%2C100:BAE6FD&height=4&width=1000" width="100%" alt="divider" />
-
-<h2 align="center">👩‍💻 ABOUT ME</h2>
-
-<div align="center">
-
-**💼 Master's Student in Artificial Intelligence | Specializing in Deep Learning**<br/>
-**🎓 Bachelor's degree in Computer Science**<br/>
-**🌱 Research Spotlight: Vision Transformer (ViT) for Medical Imaging**<br/>
-**🔬 Passionate about building intelligent systems & extracting insights from complex data**<br/>
+**💼 Master's Student in Artificial Intelligence | Specializing in Deep Learning**<br>
+**🎓 Bachelor's degree in Computer Science**<br>
+**🌱 Research Spotlight: Vision Transformer (ViT) for Medical Imaging**<br>
+**🔬 Passionate about building intelligent systems & extracting insights from complex data**<br>
 **💬 Ask me about: Neural Networks, TensorFlow/PyTorch, Data Analysis, or AI Research**
 
 </div>
 
+---
 
 <h2 align=center>🛠️ TECH STACK</h2>
 <h3 align=center>🤖 MACHINE LEARNING & DEEP LEARNING</h3>
@@ -58,7 +48,7 @@
 <img src="https://img.shields.io/badge/Anaconda-BAE6FD?style=for-the-badge&logo=anaconda&logoColor=1E3A8A">
 </p>
 
-
+---
 
 <h2 align=center>📬 CONNECT WITH ME</h2>
 <div align=center>
