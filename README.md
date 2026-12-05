@@ -1,4 +1,4 @@
-
+<div align=center><img src="https://capsule-render.vercel.app/api?type=waving&color=0:60A5FA,50:93C5FD,100:E0F2FE&height=260&width=900&text=BASANT%20SHAKIR&fontSize=54&fontColor=ffffff&fontAlignY=45&desc=Master%27s%20Student%20in%20AI%20%7C%20Deep%20Learning&descAlignY=70&descSize=16" width="100%"></div>
 
 <h2 align=center>👩‍💻 ABOUT ME</h2>
 <div align=center>
