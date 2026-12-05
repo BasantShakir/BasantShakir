@@ -1,4 +1,4 @@
-
+<div align=center><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=54&duration=2500&pause=800&color=FFFFFF&background=0B1220&center=true&vCenter=true&width=900&height=260&lines=BASANT+SHAKIR;Master%27s+Student+in+AI+%7C+Deep+Learning" width="100%"></div>
 
 <h2 align=center>👩‍💻 ABOUT ME</h2>
 <div align=center>
